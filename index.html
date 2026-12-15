@@ -18,7 +18,7 @@
 <meta name="twitter:description" content="Curated AI tool shortlists, comparisons, and practical guidance for real workflows.">
 <meta name="twitter:image" content="https://guideaitools.github.io/gat-square.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"GuideAITools","url":"https://guideaitools.com/","logo":"https://guideaitools.github.io/gat-square.png","sameAs":["https://github.com/guideaitools","https://x.com/GuideAITools","https://www.linkedin.com/company/guideaitools/","https://www.instagram.com/guideaitools/","https://www.youtube.com/@GuideAITools","https://www.facebook.com/guideaitools","https://www.tiktok.com/@guideaitools","https://www.pinterest.com/guideaitools/"]}
+{"@context":"https://schema.org","@type":"Organization","name":"GuideAITools","url":"https://guideaitools.com/","logo":"https://guideaitools.github.io/gat-square.png","sameAs":["https://github.com/guideaitools","https://x.com/GuideAITools","https://www.linkedin.com/company/guideaitools/","https://www.instagram.com/guideaitools/","https://www.youtube.com/@GuideAITools","https://www.facebook.com/guideaitools/","https://www.pinterest.com/guideaitools/"]}
 </script>
 <style>
 :root{--bg:#07110d;--panel:#0d1d16;--panel2:#10261c;--text:#f2f7f4;--muted:#b8c9bf;--accent:#35e07f;--accent2:#8ff5b7;--line:#234233;--radius:18px}
@@ -33,20 +33,24 @@ h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.04;margin:.35em 0}.lead{font
 .logo-card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:28px;padding:34px;text-align:center;box-shadow:0 24px 60px #0008}.logo-card img{width:min(230px,70%);border-radius:26px}.logo-card p{color:var(--muted);margin-bottom:0}
 section{padding:42px 0}h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 12px}.sub{color:var(--muted);max-width:46rem;margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}.card h3{margin:.2em 0 .45em}.card p{color:var(--muted)}.card a{font-weight:800;text-decoration:none}.tag{display:inline-block;color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chip{border:1px solid var(--line);background:#ffffff0a;border-radius:999px;padding:8px 14px;color:var(--muted);font-weight:650}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chip{border:1px solid var(--line);background:#ffffff0a;border-radius:999px;padding:8px 14px;color:var(--text);font-weight:650;text-decoration:none}.chip:hover{border-color:var(--accent);text-decoration:none}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}.step{border-top:3px solid var(--accent);background:var(--panel);border-radius:0 0 var(--radius) var(--radius);padding:20px}.step b{color:var(--accent)}.step p{color:var(--muted)}
 .socials{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}.socials a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:17px;color:var(--text);font-weight:800;text-decoration:none}.socials a:hover{border-color:var(--accent);text-decoration:none}.socials span{display:block;color:var(--muted);font-weight:500;font-size:.92rem}
 .cta{background:linear-gradient(135deg,#14532d,#0d1d16);border:1px solid var(--line);border-radius:26px;padding:36px}.cta p{color:var(--muted);max-width:42rem}
-footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted)}.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}.foot a{margin-right:15px}
+footer{border-top:1px solid var(--line);background:#050d09;padding:52px 0 30px;color:var(--muted)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px}.foot-grid h3{color:var(--text);font-size:1rem;margin:0 0 14px}.foot-grid ul{list-style:none;margin:0;padding:0}.foot-grid li{margin:8px 0}.foot-grid a{color:var(--muted);text-decoration:none}.foot-grid a:hover{color:var(--accent2);text-decoration:underline}
+.foot-brand{display:flex;align-items:center;gap:11px;color:var(--text);font-weight:800;font-size:1.1rem;text-decoration:none;margin-bottom:12px}.foot-brand img{width:42px;height:42px;border-radius:11px}
+.foot-social{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:16px}.foot-social a{font-weight:700}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:38px;padding-top:20px;font-size:.94rem}.foot-bottom a{color:var(--muted);margin-right:14px}
 :focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
-@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:46px}.grid,.steps,.socials{grid-template-columns:1fr 1fr}nav{display:none}}
-@media(max-width:540px){.grid,.steps,.socials{grid-template-columns:1fr}.cta{padding:26px}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:46px}.grid,.steps,.socials{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}nav{display:none}}
+@media(max-width:540px){.grid,.steps,.socials,.foot-grid{grid-template-columns:1fr}.cta{padding:26px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="https://guideaitools.github.io/"><img src="gat-square.png" alt="GuideAITools logo">GuideAITools</a>
-<nav aria-label="Primary"><a href="#explore">Explore</a><a href="#categories">Categories</a><a href="#review">How we review</a><a href="#official">Official links</a></nav>
+<nav aria-label="Primary"><a href="#explore">Explore</a><a href="#categories">Categories</a><a href="#toolkits">Toolkits</a><a href="#review">How we review</a><a href="#official">Official links</a></nav>
 </div></header>
 <main class="wrap">
 <div class="hero">
@@ -55,8 +59,8 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted)}.
 <h1>Find the right AI tool for the job — without the hype.</h1>
 <p class="lead">GuideAITools helps you choose AI tools that fit your workflow, budget, and skill level, with curated shortlists, practical comparisons, pricing notes, strengths, limitations, and alternatives.</p>
 <div class="actions">
-<a class="btn primary" href="https://guideaitools.com/">Explore the directory</a>
-<a class="btn secondary" href="https://guideaitools.com/toolkits/best-ai-development-tools/">Best AI development tools</a>
+<a class="btn primary" href="https://guideaitools.com/ai-tools/">Explore all AI tools</a>
+<a class="btn secondary" href="https://guideaitools.com/ai-toolkits/best-ai-development-tools/">Best AI development tools</a>
 </div>
 </div>
 <div class="logo-card"><img src="gat-square.png" alt="GuideAITools logo"><p>Practical guidance for writing, image and video creation, coding, productivity, marketing, and research.</p></div>
@@ -65,19 +69,44 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted)}.
 <h2>Start exploring</h2>
 <p class="sub">Use the main directory for the full collection, or jump straight to a focused category and a curated developer toolkit.</p>
 <div class="grid">
-<article class="card"><span class="tag">Main directory</span><h3>GuideAITools.com</h3><p>Browse the complete human-reviewed directory and discover tools by the work you need to get done.</p><a href="https://guideaitools.com/">Visit GuideAITools.com →</a></article>
-<article class="card"><span class="tag">Category</span><h3>AI Development Tools</h3><p>Explore AI tools for coding, debugging, documentation, testing, and developer productivity.</p><a href="https://guideaitools.com/category/ai-development-tools/">Browse development tools →</a></article>
-<article class="card"><span class="tag">Curated toolkit</span><h3>Best AI Development Tools</h3><p>A focused shortlist for developers who want practical options, clear trade-offs, and sensible alternatives.</p><a href="https://guideaitools.com/toolkits/best-ai-development-tools/">Open the toolkit →</a></article>
+<article class="card"><span class="tag">Main directory</span><h3>All AI Tools</h3><p>Browse the complete human-reviewed directory and discover tools by the work you need to get done.</p><a href="https://guideaitools.com/ai-tools/">Browse all AI tools →</a></article>
+<article class="card"><span class="tag">Category</span><h3>AI Development Tools</h3><p>Explore AI tools for coding, debugging, documentation, testing, and developer productivity.</p><a href="https://guideaitools.com/ai-tools/development/">Browse development tools →</a></article>
+<article class="card"><span class="tag">Curated toolkit</span><h3>Best AI Development Tools</h3><p>A focused shortlist for developers who want practical options, clear trade-offs, and sensible alternatives.</p><a href="https://guideaitools.com/ai-toolkits/best-ai-development-tools/">Open the toolkit →</a></article>
 </div>
 </section>
 <section id="categories">
-<h2>Built around real workflows</h2>
+<h2>Browse by category</h2>
 <p class="sub">GuideAITools covers the categories people actually search for when choosing software for everyday and professional work.</p>
-<div class="chips"><span class="chip">Writing &amp; content</span><span class="chip">Image &amp; video</span><span class="chip">Coding &amp; development</span><span class="chip">Productivity</span><span class="chip">Marketing</span><span class="chip">Research</span></div>
+<div class="chips">
+<a class="chip" href="https://guideaitools.com/ai-tools/audio/">Audio</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/development/">Development</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/writing/">Writing</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/business/">Business</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/design-art/">Design &amp; Art</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/education/">Education</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/image/">Image</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/lifestyle/">Lifestyle</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/marketing/">Marketing</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/productivity/">Productivity</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/video/">Video</a>
+<a class="chip" href="https://guideaitools.com/ai-tools/3d/">3D</a>
+</div>
+</section>
+<section id="toolkits">
+<h2>Curated AI toolkits</h2>
+<p class="sub">Focused shortlists for common jobs, with practical comparisons and clear trade-offs.</p>
+<div class="grid">
+<article class="card"><span class="tag">Toolkit</span><h3>Best AI Coding Tools</h3><p>AI coding assistants and tools for building software faster.</p><a href="https://guideaitools.com/ai-toolkits/best-ai-coding-tools/">Open toolkit →</a></article>
+<article class="card"><span class="tag">Toolkit</span><h3>Best AI Image Generator Tools</h3><p>Image generators compared for quality, control, and value.</p><a href="https://guideaitools.com/ai-toolkits/best-ai-image-generator-tools/">Open toolkit →</a></article>
+<article class="card"><span class="tag">Toolkit</span><h3>Best AI SEO Tools</h3><p>SEO tools for research, content, and optimization workflows.</p><a href="https://guideaitools.com/ai-toolkits/best-ai-seo-tools/">Open toolkit →</a></article>
+<article class="card"><span class="tag">Toolkit</span><h3>Best AI Email Marketing Tools</h3><p>Email marketing platforms with AI assistance, compared.</p><a href="https://guideaitools.com/ai-toolkits/best-ai-email-marketing-tools/">Open toolkit →</a></article>
+<article class="card"><span class="tag">Toolkit</span><h3>Best AI App Builder Tools</h3><p>Build apps with AI-assisted and no-code builders.</p><a href="https://guideaitools.com/ai-toolkits/best-ai-app-builder-tools/">Open toolkit →</a></article>
+<article class="card"><span class="tag">Toolkit</span><h3>Best AI Development Tools</h3><p>The developer shortlist for coding, testing, and shipping.</p><a href="https://guideaitools.com/ai-toolkits/best-ai-development-tools/">Open toolkit →</a></article>
+</div>
 </section>
 <section id="review">
 <h2>How we review</h2>
-<p class="sub">Every recommendation is framed around practical fit — not just feature lists or launch-day claims.</p>
+<p class="sub">Every recommendation is framed around practical fit — not just feature lists or launch-day claims. <a href="https://guideaitools.com/about-us/">Learn how GuideAITools researches and reviews AI tools</a>.</p>
 <div class="steps">
 <div class="step"><b>01</b><h3>Use cases first</h3><p>Who the tool is for, what it does well, and where it fits in a real workflow.</p></div>
 <div class="step"><b>02</b><h3>Pricing in context</h3><p>What you get at each level and whether the cost makes sense for the job.</p></div>
@@ -94,21 +123,84 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted)}.
 <a href="https://x.com/GuideAITools">X<span>@GuideAITools</span></a>
 <a href="https://www.linkedin.com/company/guideaitools/">LinkedIn<span>GuideAITools company page</span></a>
 <a href="https://www.instagram.com/guideaitools/">Instagram<span>@guideaitools</span></a>
-<a href="https://www.youtube.com/@GuideAITools?sub_confirmation=1">YouTube<span>@GuideAITools</span></a>
-<a href="https://www.facebook.com/guideaitools">Facebook<span>GuideAITools</span></a>
-<a href="https://www.tiktok.com/@guideaitools">TikTok<span>@guideaitools</span></a>
+<a href="https://www.youtube.com/@GuideAITools">YouTube<span>@GuideAITools</span></a>
+<a href="https://www.facebook.com/guideaitools/">Facebook<span>GuideAITools</span></a>
 <a href="https://www.pinterest.com/guideaitools/">Pinterest<span>GuideAITools</span></a>
 </div>
 </section>
 <section><div class="cta">
 <h2>Choose AI tools with confidence</h2>
 <p>Start with the directory, compare your shortlist, and pick the tool that matches your workflow, budget, and skill level.</p>
-<a class="btn primary" href="https://guideaitools.com/">Start at GuideAITools.com</a>
+<a class="btn primary" href="https://guideaitools.com/ai-tools/">Start at GuideAITools.com</a>
 </div></section>
 </main>
-<footer><div class="wrap foot">
-<div><strong>GuideAITools</strong><br>Human-reviewed AI tools, comparisons, and practical guidance.</div>
-<div><a href="https://guideaitools.com/">Directory</a><a href="https://guideaitools.com/category/ai-development-tools/">Development tools</a><a href="https://guideaitools.com/toolkits/best-ai-development-tools/">Developer toolkit</a><a href="https://github.com/guideaitools/guideaitools.github.io">Source on GitHub</a></div>
-</div></footer>
+<footer>
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="foot-brand" href="https://guideaitools.com/"><img src="gat-square.png" alt="GuideAITools logo">GuideAITools</a>
+<p>Discover the best AI tools for every need. We research, test, and compare AI tools so you can choose with confidence.</p>
+<div class="foot-social">
+<a href="https://www.facebook.com/guideaitools/">Facebook</a>
+<a href="https://www.instagram.com/guideaitools/">Instagram</a>
+<a href="https://www.linkedin.com/company/guideaitools/">LinkedIn</a>
+<a href="https://www.pinterest.com/guideaitools/">Pinterest</a>
+<a href="https://x.com/GuideAITools">X</a>
+<a href="https://www.youtube.com/@GuideAITools">YouTube</a>
+<a href="https://github.com/guideaitools">GitHub</a>
+</div>
+</div>
+<div>
+<h3>Explore</h3>
+<ul>
+<li><a href="https://guideaitools.com/">Home</a></li>
+<li><a href="https://guideaitools.com/ai-tools/">AI Tools</a></li>
+<li><a href="https://guideaitools.com/blogs/">Our Blog</a></li>
+<li><a href="https://guideaitools.com/ai-news/">AI News</a></li>
+<li><a href="https://guideaitools.com/about-us/">About Us</a></li>
+<li><a href="https://guideaitools.com/contact-us/">Contact Us</a></li>
+<li><a href="https://guideaitools.com/submit-ai-tools/">Submit AI Tool</a></li>
+<li><a href="https://guideaitools.com/write-for-us/">Write For Us</a></li>
+<li><a href="https://guideaitools.com/featured-tools/">Featured Tools</a></li>
+</ul>
+</div>
+<div>
+<h3>Tool Categories</h3>
+<ul>
+<li><a href="https://guideaitools.com/ai-tools/audio/">Audio</a></li>
+<li><a href="https://guideaitools.com/ai-tools/development/">Development</a></li>
+<li><a href="https://guideaitools.com/ai-tools/writing/">Writing</a></li>
+<li><a href="https://guideaitools.com/ai-tools/business/">Business</a></li>
+<li><a href="https://guideaitools.com/ai-tools/design-art/">Design &amp; Art</a></li>
+<li><a href="https://guideaitools.com/ai-tools/education/">Education</a></li>
+<li><a href="https://guideaitools.com/ai-tools/image/">Image</a></li>
+<li><a href="https://guideaitools.com/ai-tools/lifestyle/">Lifestyle</a></li>
+<li><a href="https://guideaitools.com/ai-tools/marketing/">Marketing</a></li>
+<li><a href="https://guideaitools.com/ai-tools/productivity/">Productivity</a></li>
+<li><a href="https://guideaitools.com/ai-tools/video/">Video</a></li>
+<li><a href="https://guideaitools.com/ai-tools/3d/">3D</a></li>
+</ul>
+</div>
+<div>
+<h3>Legal</h3>
+<ul>
+<li><a href="https://guideaitools.com/privacy-policy/">Privacy Policy</a></li>
+<li><a href="https://guideaitools.com/terms-of-service/">Terms of Service</a></li>
+<li><a href="https://guideaitools.com/cookie-policy/">Cookie Policy</a></li>
+<li><a href="https://guideaitools.com/disclaimer/">Disclaimer</a></li>
+</ul>
+<h3 style="margin-top:24px">GitHub Pages</h3>
+<ul>
+<li><a href="https://guideaitools.github.io/">guideaitools.github.io</a></li>
+<li><a href="https://github.com/guideaitools/guideaitools.github.io">Source on GitHub</a></li>
+</ul>
+</div>
+</div>
+<div class="foot-bottom">
+<div>© 2026 GuideAITools. All rights reserved.</div>
+<div><a href="https://guideaitools.com/privacy-policy/">Privacy</a><a href="https://guideaitools.com/terms-of-service/">Terms</a><a href="https://guideaitools.com/contact-us/">Contact</a></div>
+</div>
+</div>
+</footer>
 </body>
 </html>
